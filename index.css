@@ -1,0 +1,66 @@
+*{
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+main {
+    width: 450px;
+    height: 450px;
+    display: flex;
+    margin: auto;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.section1 {
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    margin: 0;
+}
+
+img {
+    width: 178px;
+    display: block;
+}
+
+div {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+h2, h3 {
+    margin: 0;
+}
+
+.inc-dec {
+    padding: 5px 30px;
+    font-size: 30px;
+}
+
+.add-to-cart {
+    padding: 10px 10px;
+    font-size: 20px;
+}
+
+
